@@ -1,0 +1,21 @@
+#include <cstdlib>
+#include <iostream>
+using namespace std;
+
+int main() {
+	setlocale(0, "");
+	cout << "--------Таблица умножения--------" << endl;
+	int a = 1;
+	int i = 0;
+	int b = 1;
+	int c;
+	cout << "Введите число от 1 до 10: " << endl;
+	cin >> a;
+	while (i != 10) {
+		c = a * b;
+		cout << a << "*" << b << "=" << c << endl;
+		b++;
+		i++;
+	}
+	
+}
